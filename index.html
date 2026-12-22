@@ -166,11 +166,7 @@
       }
 
       function onCaptchaExpired() {
-        const captchaError = document
-          .getElementById("contact-form-captcha")
-          .querySelector(".form-error");
-        captchaError.textContent =
-          "Bevestig alsjeblieft dat je geen robot bent.";
+        setCaptchaError();
       }
 
       function removeCaptchaError() {
@@ -180,7 +176,13 @@
         captchaError.textContent = "";
       }
 
-      function setCaptchaError() {}
+      function setCaptchaError() {
+        const captchaError = document
+          .getElementById("contact-form-captcha")
+          .querySelector(".form-error");
+        captchaError.textContent =
+          "Bevestig alsjeblieft dat je geen robot bent.";
+      }
 
       form.addEventListener("change", removeCaptchaError);
 

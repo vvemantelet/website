@@ -16,6 +16,14 @@ body {
   color: var(--color-foreground);
 }
 
+a {
+  color: var(--color-brand);
+}
+a:hover {
+  color: var(--color-brand-dark);
+  text-decoration: none;
+}
+
 .page {
   display: grid;
   gap: 5rem;
@@ -223,6 +231,10 @@ a.button {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+}
+.page-section-contact form footer {
+  color: var(--color-foreground-muted);
+  text-align: center;
 }
 
 @media (max-width: 1200px) {

@@ -4,6 +4,7 @@
   --color-foreground: oklch(37.2% 0.044 257.287);
   --color-foreground-muted: oklch(70.4% 0.04 256.788);
   --color-border: oklch(92.9% 0.013 255.508);
+  --color-error-foreground: oklch(50.5% 0.213 27.518);
 }
 
 body {
@@ -43,6 +44,10 @@ body {
   padding-right: 1.5rem;
   border-radius: 2rem;
   display: inline-block;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
 }
 
 .button:hover {
@@ -51,6 +56,44 @@ body {
 
 a.button {
   text-decoration: none;
+}
+
+.form-field {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 0.5em;
+}
+
+@media (max-width: 720px) {
+  .form-field {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-field-label {
+  font-weight: 500;
+}
+.form-error {
+  color: var(--color-error-foreground);
+}
+.form-field input[type="text"],
+.form-field input[type="tel"],
+.form-field input[type="email"],
+.form-field textarea {
+  padding: 0.5em;
+  padding-left: 1em;
+  padding-right: 1em;
+  font-size: inherit;
+  border: 1px solid var(--color-foreground-muted);
+  color: var(--color-foreground);
+  font-family: inherit;
+  outline-color: var(--color-brand);
+  border-radius: 0.5rem;
+}
+.form-field .form-error {
+  grid-column-start: 1;
+  grid-column-end: 3;
 }
 
 .page-section-hero .page-section-wrapper {
@@ -106,7 +149,8 @@ a.button {
   flex: 1;
 }
 
-.hero-content-title {
+.hero-content-title,
+.page-section-contact h2 {
   font-size: 3rem;
   line-height: 1.25;
   color: var(--color-brand);
@@ -164,6 +208,21 @@ a.button {
 }
 .page-section-footer li:first-of-type:before {
   display: none;
+}
+
+.page-section-contact .page-section-wrapper {
+  border: 1px solid var(--color-border);
+  padding: 2rem;
+  border-radius: 1rem;
+  max-width: 720px;
+}
+.page-section-contact h2 {
+  margin-bottom: 3rem;
+}
+.page-section-contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
 }
 
 @media (max-width: 1200px) {

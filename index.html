@@ -18,10 +18,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <meta
-      name="apple-mobile-web-app-title"
-      content="VvE gebouw De Mantelet"
-    />
+    <meta name="apple-mobile-web-app-title" content="VvE gebouw De Mantelet" />
     <link rel="manifest" href="/site.webmanifest" />
   </head>
   <body>
@@ -104,7 +101,41 @@
         </div>
       </main>
       <section class="page-section page-section-contact">
-        <div class="page-section-wrapper"></div>
+        <div class="page-section-wrapper">
+          <h2>Contact</h2>
+          <form
+            id="contact-form"
+            action="https://api.web3forms.com/submit"
+            method="POST"
+          >
+            <input
+              type="hidden"
+              name="access_key"
+              value="a241015e-ea51-4d6d-9d4e-aa8a24d6c2e6"
+            />
+            <label class="form-field">
+              <span class="form-field-label">Naam *</span>
+              <input type="text" name="name" required />
+            </label>
+            <label class="form-field">
+              <span class="form-field-label">E-mailadres *</span>
+              <input type="email" name="email" required />
+            </label>
+            <label class="form-field">
+              <span class="form-field-label">Telefoonnummer</span>
+              <input type="tel" name="phone" />
+            </label>
+            <label class="form-field">
+              <span class="form-field-label">Bericht *</span>
+              <textarea name="message" required></textarea>
+            </label>
+            <div id="contact-form-captcha" class="form-field">
+              <div class="h-captcha" data-captcha="true" data-lang="nl"></div>
+              <span class="form-error"></span>
+            </div>
+            <button type="submit" class="button">Submit</button>
+          </form>
+        </div>
       </section>
       <footer class="page-section page-section-footer">
         <div class="page-section-wrapper">
@@ -118,5 +149,33 @@
         </div>
       </footer>
     </div>
+
+    <script src="https://web3forms.com/client/script.js" async defer></script>
+
+    <script>
+      const form = document.getElementById("contact-form");
+
+      form.addEventListener("change", function () {
+        const captchaError = document
+          .getElementById("contact-form-captcha")
+          .querySelector(".form-error");
+        captchaError.textContent = "";
+      });
+
+      form.addEventListener("submit", function (e) {
+        const hCaptcha = form.querySelector(
+          "textarea[name=h-captcha-response]",
+        ).value;
+
+        if (!hCaptcha) {
+          e.preventDefault();
+          const captchaError = document
+            .getElementById("contact-form-captcha")
+            .querySelector(".form-error");
+          captchaError.textContent = "Bevestig dat je geen robot bent";
+          return;
+        }
+      });
+    </script>
   </body>
 </html>

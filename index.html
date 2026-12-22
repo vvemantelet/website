@@ -130,7 +130,13 @@
               <textarea name="message" required></textarea>
             </label>
             <div id="contact-form-captcha" class="form-field">
-              <div class="h-captcha" data-captcha="true" data-lang="nl"></div>
+              <div
+                class="h-captcha"
+                data-callback="onCaptchaChange"
+                data-expired-callback="onCaptchaExpired"
+                data-captcha="true"
+                data-lang="nl"
+              ></div>
               <span class="form-error"></span>
             </div>
             <button type="submit" class="button">Submit</button>
@@ -155,12 +161,28 @@
     <script>
       const form = document.getElementById("contact-form");
 
-      form.addEventListener("change", function () {
+      function onCaptchaChange() {
+        removeCaptchaError();
+      }
+
+      function onCaptchaExpired() {
+        const captchaError = document
+          .getElementById("contact-form-captcha")
+          .querySelector(".form-error");
+        captchaError.textContent =
+          "Bevestig alsjeblieft dat je geen robot bent.";
+      }
+
+      function removeCaptchaError() {
         const captchaError = document
           .getElementById("contact-form-captcha")
           .querySelector(".form-error");
         captchaError.textContent = "";
-      });
+      }
+
+      function setCaptchaError() {}
+
+      form.addEventListener("change", removeCaptchaError);
 
       form.addEventListener("submit", function (e) {
         const hCaptcha = form.querySelector(
@@ -169,10 +191,7 @@
 
         if (!hCaptcha) {
           e.preventDefault();
-          const captchaError = document
-            .getElementById("contact-form-captcha")
-            .querySelector(".form-error");
-          captchaError.textContent = "Bevestig dat je geen robot bent";
+          setCaptchaError();
           return;
         }
       });

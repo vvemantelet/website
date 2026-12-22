@@ -7,6 +7,10 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0&icon_names=location_on,diversity_3,markunread_mailbox,shield_with_house"
+    />
     <link rel="stylesheet" href="./reset.css" />
     <link rel="stylesheet" href="./style.css" />
   </head>
@@ -14,7 +18,10 @@
     <div class="page">
       <header class="page-section page-section-navigation">
         <div class="page-section-wrapper">
-          <!--<h1>VvE “De Mantelet”</h1>-->
+          <div class="navigation-logo">
+            <span class="navigation-logo-icon material-symbols-rounded">shield_with_house</span>
+            <h1>VvE gebouw “De Mantelet”</h1>
+          </div>
           <nav></nav>
         </div>
       </header>
@@ -32,6 +39,72 @@
           <div class="hero-image"></div>
         </div>
       </section>
+      <main class="page-section page-section-main">
+        <div class="page-section-wrapper">
+          <section class="main-card">
+            <span class="main-card-icon material-symbols-rounded"
+              >location_on</span
+            >
+            <div>
+              <h2>Locatie</h2>
+              <p>
+                Mantelet 41 tot en met 59<br />
+                7461 SW<br />
+                Rijssen
+              </p>
+            </div>
+            <footer>
+              <a
+                class="button"
+                href="https://maps.app.goo.gl/tmhQfj8MdvMd5t339"
+                target="_blank"
+                >Weergeven op kaart</a
+              >
+            </footer>
+          </section>
+          <section class="main-card">
+            <span class="main-card-icon material-symbols-rounded"
+              >diversity_3</span
+            >
+            <div>
+              <h2>Bestuur</h2>
+              <ul>
+                <li>Anneleen Mateboer (voorzitter)</li>
+                <li>Rik Jansen (penningmeester)</li>
+                <li>Bastiaan ten Klooster (secretaris)</li>
+              </ul>
+            </div>
+          </section>
+          <section class="main-card">
+            <span class="main-card-icon material-symbols-rounded"
+              >markunread_mailbox</span
+            >
+            <div>
+              <h2>Postadres</h2>
+              <p>
+                (geen bezoekadres)<br />
+                Jacob Catsstraat 3<br />
+                7461 ZA<br />
+                Rijssen
+              </p>
+            </div>
+          </section>
+        </div>
+      </main>
+      <section class="page-section page-section-contact">
+        <div class="page-section-wrapper"></div>
+      </section>
+      <footer class="page-section page-section-footer">
+        <div class="page-section-wrapper">
+          <ul>
+            <li>
+              Statutaire naam: Vereniging van Eigenaars van het gebouw “De
+              Mantelet” gelegen aan Mantelet 41 tot en met 59 te Rijssen
+            </li>
+            <li>KVK-nummer: 42224676</li>
+          </ul>
+        </div>
+      </footer>
     </div>
   </body>
 </html>

@@ -1,44 +1,99 @@
+:root {
+  --color-brand: oklch(37.9% 0.146 265.522);
+  --color-brand-dark: oklch(28.2% 0.091 267.935);
+  --color-foreground: oklch(37.2% 0.044 257.287);
+  --color-foreground-muted: oklch(70.4% 0.04 256.788);
+  --color-border: oklch(92.9% 0.013 255.508);
+}
+
 body {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  color: rgb(3, 36, 59);
   line-height: 1.5;
+  color: var(--color-foreground);
 }
 
 .page {
-    display: grid;
-    gap: 3rem;
-    padding-bottom: 3rem;;
+  display: grid;
+  gap: 5rem;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
 }
 
 .page-section {
-    
+  padding-left: 2rem;
+  padding-right: 2rem;
 }
 
 .page-section .page-section-wrapper {
-    max-width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
 }
 
-.page-section-navigation {
-    padding-top: 3rem;
-    padding-bottom: 3rem;
+.button {
+  background-color: var(--color-brand);
+  color: #fff;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  border-radius: 2rem;
+  display: inline-block;
+}
+
+.button:hover {
+  background-color: var(--color-brand-dark);
+}
+
+a.button {
+  text-decoration: none;
 }
 
 .page-section-hero .page-section-wrapper {
-    display: flex;
-    gap: 4rem;
+  display: flex;
+  gap: 4rem;
+}
+
+.page-section-main .page-section-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.page-section-footer {
+  color: var(--color-foreground-muted);
+}
+
+.page-section-footer .page-section-wrapper {
+  text-align: center;
+}
+
+.page-section-navigation h1 {
+  font-weight: 600;
+}
+
+.navigation-logo {
+  display: flex;
+  gap: 0.5em;
+  align-items: center;
+  color: var(--color-brand);
+  user-select: none;
+}
+
+.navigation-logo-icon {
+  font-size: 2.5rem;
 }
 
 .hero-content {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    justify-content: center;
-    gap: 2rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: center;
+  gap: 2rem;
 }
 
 .hero-image {
@@ -46,19 +101,127 @@ body {
   background-size: cover;
   background-position: center center;
   width: min(50vw, 600px);
-  aspect-ratio: calc(4/3);
-  border-radius: 72px;
+  aspect-ratio: calc(4 / 3);
+  border-radius: 4.5rem;
   flex: 1;
 }
 
 .hero-content-title {
-    font-size: 3rem;
-    line-height: 1.25;
+  font-size: 3rem;
+  line-height: 1.25;
+  color: var(--color-brand);
 }
 
-/*
+.main-card {
+  border: 1px solid var(--color-border);
+  background-color: oklch(98.4% 0.003 247.858);
+  width: 100%;
+  border-radius: 1rem;
+  padding: 1rem;
+  align-items: start;
+  box-sizing: border-box;
+}
+
+.main-card-icon {
+  background-color: var(--color-brand);
+  color: #fff;
+  padding: 0.75rem;
+  border-radius: 50%;
+  font-size: 1.75rem;
+  user-select: none;
+}
+
+.main-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+}
+
+.main-card footer {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  display: flex;
+  padding: 1rem;
+}
+
+.main-card footer .button {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.main-card h2 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--color-brand);
+  margin-bottom: 0.25rem;
+}
+
+.page-section-footer li {
+  display: inline;
+}
+.page-section-footer li::before {
+  content: " • ";
+}
+.page-section-footer li:first-of-type:before {
+  display: none;
+}
+
 @media (max-width: 1200px) {
-  body {
+  .page-section-hero .page-section-wrapper {
+    gap: 3rem;
+  }
+  .hero-image {
     background-image: url("./images/background_small.jpg");
+  }
+}
+
+@media (max-width: 1200px) and (min-width: 720px) {
+  .page-section-hero {
+    padding-right: 0;
+  }
+  .hero-image {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+}
+
+@media (max-width: 1080px) {
+  .page {
+    gap: 4rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  .hero-content-title {
+    font-size: 2.5rem;
+  }
+  .hero-content {
+    gap: 1rem;
+  }
+  .page-section-main .page-section-wrapper {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 780px) {
+  .page {
+    gap: 3rem;
+  }
+  .page-section-main .page-section-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .page-section-hero .page-section-wrapper {
+    flex-direction: column;
+  }
+  .hero-content-title {
+    font-size: 2rem;
+  }
+  .hero-image {
+    width: 100%;
+    aspect-ratio: 2;
+    background-size: cover;
+    border-radius: 3rem;
   }
 }

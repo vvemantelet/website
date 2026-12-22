@@ -274,11 +274,22 @@ a.button {
 }
 
 @media (max-width: 780px) {
+  .page-section {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
   .page {
     gap: 3rem;
   }
   .page-section-main .page-section-wrapper {
     grid-template-columns: 1fr;
+  }
+  .page-section-contact .page-section-wrapper {
+    padding: 1rem;
+    overflow: hidden;
+  }
+  .page-section-contact h2 {
+    margin-bottom: 1.5rem;
   }
 }
 

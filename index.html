@@ -1,9 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="nl">
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <title>VvE gebouw “De Mantelet”</title>
+    <meta name="apple-mobile-web-app-title" content="VvE gebouw De Mantelet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://vvemantelet.nl/#organisatie",
+            "name": "Vereniging van Eigenaars gebouw “De Mantelet”",
+            "alternateName": "VvE gebouw “De Mantelet”",
+            "url": "https://vvemantelet.nl",
+            "legalName": "Vereniging van Eigenaars van het gebouw “De Mantelet” gelegen aan Mantelet 41 tot en met 59 te Rijssen",
+            "nonprofitStatus": "https://schema.org/NonprofitSBBI",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "KvK-nummer",
+              "value": "42224676"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "name": "Postadres",
+              "addressCountry": "NL",
+              "postalCode": "7461 ZA",
+              "streetAddress": "Jacob Catsstraat 3"
+            },
+            "location": {
+              "@id": "https://vvemantelet.nl/#gebouw"
+            },
+            "mainEntityOfPage": {
+              "@id": "https://vvemantelet.nl/#webpage"
+            }
+          },
+          {
+            "@type": "ApartmentComplex",
+            "@id": "https://vvemantelet.nl/#gebouw",
+            "name": "De Mantelet",
+            "image": "https://vvemantelet.nl/images/background.jpg",
+            "numberOfAccommodationUnits": {
+              "@type": "QuantitativeValue",
+              "value": 10,
+              "unitText": "woningen"
+            },
+            "description": "10 BeBo-woningen in 't Opbroek in Rijssen. Vijf woningen bevinden zich op de begane grond en vijf woningen bevinden zich op de verdieping.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "NL",
+              "postalCode": "7461 SW",
+              "streetAddress": "Mantelet 41 tot en met 59"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://vvemantelet.nl/#website",
+            "url": "https://vvemantelet.nl/",
+            "name": "VvE De Mantelet",
+            "inLanguage": "nl-NL",
+            "publisher": {
+              "@id": "https://vvemantelet.nl/#organisatie"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://vvemantelet.nl/#webpage",
+            "url": "https://vvemantelet.nl/",
+            "name": "VvE De Mantelet",
+            "isPartOf": {
+              "@id": "https://vvemantelet.nl/#website"
+            },
+            "mainEntity": {
+              "@id": "https://vvemantelet.nl/#organisatie"
+            },
+            "about": {
+              "@id": "https://vvemantelet.nl/#gebouw"
+            },
+            "inLanguage": "nl-NL"
+          }
+        ]
+      }
+    </script>
+
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
@@ -14,13 +103,6 @@
     />
     <link rel="stylesheet" href="./reset.css" />
     <link rel="stylesheet" href="./style.css?v=3" />
-    <title>VvE gebouw “De Mantelet”</title>
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="VvE gebouw De Mantelet" />
-    <link rel="manifest" href="/site.webmanifest" />
   </head>
   <body>
     <div class="page">
@@ -142,7 +224,13 @@
               <span class="form-error"></span>
             </div>
             <button type="submit" class="button">Submit</button>
-            <footer>Dit formulier wordt verwerkt door Web3Forms (<a href="https://web3forms.com/privacy" target="_blank">Privacyverklaring</a>).</footer>
+            <footer>
+              Dit formulier wordt verwerkt door Web3Forms (<a
+                href="https://web3forms.com/privacy"
+                target="_blank"
+                >Privacyverklaring</a
+              >).
+            </footer>
           </form>
         </div>
       </section>

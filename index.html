@@ -155,24 +155,34 @@
     <script>
       const form = document.getElementById("contact-form");
 
-      form.addEventListener("change", function () {
+      function removeCaptchaError() {
         const captchaError = document
           .getElementById("contact-form-captcha")
           .querySelector(".form-error");
         captchaError.textContent = "";
-      });
+
+        const hCaptchaField = form.querySelector(
+          "textarea[name=h-captcha-response]",
+        );
+        hCaptchaField.removeEventListener("input", removeCaptchaError);
+      }
+
+      form.addEventListener("change", removeCaptchaError);
 
       form.addEventListener("submit", function (e) {
-        const hCaptcha = form.querySelector(
+        const hCaptchaField = form.querySelector(
           "textarea[name=h-captcha-response]",
-        ).value;
+        );
+        const hCaptcha = hCaptchaField.value;
 
         if (!hCaptcha) {
           e.preventDefault();
           const captchaError = document
             .getElementById("contact-form-captcha")
             .querySelector(".form-error");
-          captchaError.textContent = "Bevestig dat je geen robot bent";
+          captchaError.textContent =
+            "Bevestig alsjeblieft dat je geen robot bent.";
+          hCaptchaField.addEventListener("input", removeCaptchaError);
           return;
         }
       });

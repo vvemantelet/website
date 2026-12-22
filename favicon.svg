@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><style>
+    #light-icon {
+      display: inline;
+    }
+    #dark-icon {
+      display: none;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      #light-icon {
+        display: none;
+      }
+      #dark-icon {
+        display: inline;
+      }
+    }
+  </style><g id="light-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g><g transform="matrix(41.666666666666664,0,0,41.666666666666664,0,0)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#1c398e"><path d="M10,16q0-0.43 0.29-0.71T11,15h2q0.43,0 0.71,0.29T14,16v4.6q0,0.2 0.18,0.32t0.38,0.02q1.7-0.95 2.93-2.44t1.82-3.34L12,9.52L4.7,15.18Q5.3,17 6.51,18.48T9.4,20.9q0.2,0.13 0.4,0T10,20.55V16ZM4,6.38V11.1q0,0.45 0.04,1t0.14,0.97l6.6-5.13Q11.33,7.52 12,7.52t1.23,0.43l6.6,5.13q0.1-0.43 0.14-0.97t0.04-1V6.38q0-0.63-0.36-1.13T18.7,4.52l-6-2.25Q12.35,2.15 12,2.15T11.3,2.27l-6,2.25Q4.73,4.75 4.36,5.25T4,6.38Z"></path></svg></g></g></svg></g><g id="dark-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g><g transform="matrix(41.666666666666664,0,0,41.666666666666664,0,0)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#ffffff"><path d="M10,16q0-0.43 0.29-0.71T11,15h2q0.43,0 0.71,0.29T14,16v4.6q0,0.2 0.18,0.32t0.38,0.02q1.7-0.95 2.93-2.44t1.82-3.34L12,9.52L4.7,15.18Q5.3,17 6.51,18.48T9.4,20.9q0.2,0.13 0.4,0T10,20.55V16ZM4,6.38V11.1q0,0.45 0.04,1t0.14,0.97l6.6-5.13Q11.33,7.52 12,7.52t1.23,0.43l6.6,5.13q0.1-0.43 0.14-0.97t0.04-1V6.38q0-0.63-0.36-1.13T18.7,4.52l-6-2.25Q12.35,2.15 12,2.15T11.3,2.27l-6,2.25Q4.73,4.75 4.36,5.25T4,6.38Z"></path></svg></g></g></svg></g></svg>

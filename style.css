@@ -263,7 +263,8 @@ a.button {
     padding-top: 2rem;
     padding-bottom: 2rem;
   }
-  .hero-content-title {
+  .hero-content-title,
+  .page-section-contact h2 {
     font-size: 2.5rem;
   }
   .hero-content {
@@ -298,7 +299,8 @@ a.button {
   .page-section-hero .page-section-wrapper {
     flex-direction: column;
   }
-  .hero-content-title {
+  .hero-content-title,
+  .page-section-contact h2 {
     font-size: 2rem;
   }
   .hero-image {

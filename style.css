@@ -243,9 +243,6 @@ a.button {
   .page-section-hero .page-section-wrapper {
     gap: 3rem;
   }
-  .hero-image {
-    background-image: url("./images/background_small.jpg?v=3");
-  }
 }
 
 @media (max-width: 1200px) and (min-width: 720px) {
